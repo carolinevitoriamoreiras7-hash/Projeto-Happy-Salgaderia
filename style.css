@@ -1,0 +1,893 @@
+.alfa-slab-one-regular {
+  font-family: "Alfa Slab One", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+ 
+body {
+    align-items: center;
+    margin: 0;
+    padding: 0;
+ 
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    z-index: 100;
+    width: 100%;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #c83f28;
+    padding: 2px;
+}
+ 
+nav img {
+    position: relative;
+    left: 8%;
+    width: 70px;
+    border-radius: 12px;
+}
+ 
+.navegação ul {
+    font-size: 16px;
+    display: flex;
+    list-style: none;
+    gap: 50px;
+    margin-left: 270px;
+}
+ 
+.navegação {
+    position: relative;
+    left: 17%;
+ 
+}
+ 
+ 
+.alt{
+    position: relative;
+    left: 140px;
+    font-family: 'montserrat' , sans-serif ;
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.5s;
+}
+ 
+.alt:hover {
+    color: #f4c84c;
+    transition: 0.5s;
+}
+ 
+.cadastro ul {
+   
+    position: relative;
+    right: 82%;
+    list-style: none;
+}
+ 
+.cadastro {
+    display: inline-block;
+    position: relative;
+    list-style: none;
+    left: 190px;
+    text-decoration: none;
+    color: black;
+    background: #ffd54f;
+    font-family: 'Open sans' , sans-serif;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-weight: 400;
+    font-size: 18px;
+    transition: 0.5s;
+}
+ 
+.cadastro:hover{
+    background-color: #ffefac;
+    transform: scale(1.05);
+    transition: 0.5s;
+}
+ 
+.hero {
+    display: flex;
+    background-color: #ffd54f;
+    padding: 160px;
+    align-items: center;
+    justify-content: space-between;
+}
+ 
+.textos-hero h1 {
+    left: 5%;
+    bottom: 70px;
+    position: relative;
+    font-size: 100px;
+    color: #d0633e;
+}
+ 
+.textos-hero h1 span {
+    color: #c83f28;
+}
+ 
+.textos-hero p {
+    color: #6b2d18;
+    left: 5%;
+    bottom:100px;
+    position: relative;
+    font-size: 40px;
+    font-style: italic;
+}
+ 
+.textos-hero p span {
+    color: #c83a1e;
+    font-weight: bold;
+}
+ 
+.hero a {
+    position: absolute;
+    left: 11%;
+    top: 760px;
+    width: 210px;
+    padding: 20px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    list-style: none;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 26px;
+    text-align: center;
+    color: white;
+}
+ 
+.cardapio {
+    background: #c83a1e;
+    color: white;
+    transition: 0.5s;
+}
+ 
+.cardapio:hover {
+    background-color: #d95c3a;
+    transform: scale(1.05);
+    transition: 0.5s;
+}
+ 
+.hero img {
+    position: relative;
+    top: 12px;
+    left: 60px;
+    width: 720px;
+    border-radius: 5%;
+    display: flex;
+    align-items: center;
+}
+ 
+.quem-somos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 0;
+    background: #ffe26c;
+    height: 1000px;
+}
+ 
+ 
+.sobre {
+    position: relative;
+    left: 10%;
+    align-items: center;
+    width: 100%;
+}
+ 
+.sobre h2 {
+    font-family: "Alfa Slab One", serif;
+    font-size: 65px;
+    color:#c83f28;
+    margin-left: 80px;
+}
+ 
+.sobre p {
+    font-family: 'montserrat' , sans-serif ;
+    font-size: 23px;
+    color:#6b2d18;
+    line-height: 1.6;
+    margin-left: 85px;
+    position: relative;
+    bottom:30px;
+}
+ 
+.quem-somos-img:hover {
+    transform: scale(1.01);
+    transition: 0.5s;
+}
+ 
+.quem-somos-img {
+    position: relative;
+    right: 777px;
+    top: 464px;
+    bottom: 470px;
+    width: 75%;
+    border-radius: 20px;
+    transition: 0.5s;
+}
+ 
+.cards {
+    position: relative;
+    left: 800px;
+    top: -400px;
+    align-items: end;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+ 
+.card:hover {
+    transition: 0.5s;
+    transform: scale(1.02);
+}
+ 
+.card {
+    position: relative;
+    width: 370px;
+    background-color:#ffefac;
+    padding: 10px 10px 10px 10px;
+    border-radius: 20px;
+    transition: 0.5s;
+}
+ 
+.card .icon {
+    position: absolute;
+    top: -10px;
+    right: -25px;
+    width: 70px;
+    height: 70px;
+    background-color: #c83f28;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+ 
+ 
+.card {
+    box-shadow: 0 4px 0 rgba(0,0,0,0.1);
+}
+ 
+ 
+.card .icon img {
+    width: 50px;
+}
+ 
+.card h3 {
+    position: relative;
+    left: 12px;
+    align-items: center;
+    color: #955641;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+ 
+.divider {
+    position: relative;
+    left: 12px;
+    width: 80%;
+    height: 1px;
+    background-color: #c75f3b;
+    margin: 10px 0;
+}
+ 
+.card p {
+    position: relative;
+    left: 12px;
+    align-items: center;
+    font-size: 24px;
+    color: #6b2d18;
+    line-height: 1.2;
+}
+ 
+.sec-cardapio {
+    background-color:#ffea95;
+    padding: 140px;
+}
+ 
+ 
+.sec-cardapio h2 {
+    font-family: "Alfa Slab One", serif;
+    color: #c83f28;
+    font-size: 100px;
+    margin-top: 0;
+    text-align: center;
+    position: relative;
+    top: -60px;
+}
+ 
+ 
+.tamanhos {
+    font-weight: 700;
+}
+ 
+.cardapio-produtos {
+    display: grid;
+    grid-template-columns:1fr 1fr;
+    gap: 60px;
+}
+ 
+.texto h3 {
+    color:#6b2d18;
+    display: flex;
+    justify-content:space-between;
+    font-size: 30px;
+    margin: 0%;
+}
+ 
+.texto p {
+    color:#6b2d18;
+    font-size:25px;
+    margin-bottom: 5px;
+    margin-top: 10px;
+    padding: 0px;
+}
+ 
+ 
+.bloco-esquerda{
+    display:flex;
+    align-items:flex-start;
+    gap:60px;
+}
+ 
+.bloco-direita {
+    position: relative;
+    left: 0px;
+    display:flex;
+    align-items:flex-start;
+}
+ 
+ 
+.linha-destaque {
+    border-top:1px solid #c83f28;
+    width:400px;
+    margin-top: 5px;
+}
+ 
+ 
+.linha-destaque p {
+    display: flex;
+    justify-content: space-between;
+    width: 400px;
+    margin: 0;
+    margin-top: 10px;
+}
+ 
+.valor{
+    color:#6b2d18;
+    font-weight:bold;
+    font-size: 24px;
+}
+ 
+.valor-pastel {
+    font-weight:bold;
+    margin-left: 190px;
+}
+ 
+.titulo {
+    text-align: center;
+}
+ 
+.imagens img {
+    position: relative;
+    left: 35px;
+    width: 260px;
+    height:  280px;
+}
+ 
+.cta {
+    background:#f4d46a;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    min-height:100vh;
+    padding:0 90px;
+    gap:90px;
+}
+ 
+.texto-cta {
+    margin-left: 70px;
+}
+ 
+.texto-cta h2 {
+    font-family:"Alfa Slab One", serif;
+    font-size:120px;
+    line-height:0.95;
+    color:#fff;
+    margin:0;
+    white-space: nowrap;
+}
+ 
+.texto-cta h2 span {
+    color: #d0633e;
+}
+ 
+.texto-cta hr {
+    width:500px;
+    height:3px;
+    border:none;
+    background:#c83f28;
+    margin:20px 0 35px;
+}
+ 
+.texto-cta p {
+    font-size: 58px;
+    color: #c83f28;
+    margin-bottom: 35px;
+}
+ 
+.texto-cta p span {
+    font-family: 'montserrat';
+    font-weight: bold;
+    font-size: 60px;
+}
+ 
+.btn-cta {
+    width:430px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:15px;
+    padding:18px;
+    border-radius:25px;
+    background:#ffb300;
+    text-decoration:none;
+    color:#5c2a1c;
+    font-weight:bold;
+    font-size:23px;
+    box-shadow:3px 3px 0 #6b5b3d;
+}
+ 
+.btn-cta:hover {
+    transform: translateY(-3px);
+}
+ 
+ 
+.img-cta img {
+    margin-right: 80px;
+    width: 880px;
+}
+ 
+.botão-hamburger {
+    display: none;
+    position: relative;
+    right: 10%;
+    top: -10px;
+    width: 60px;
+    height: 60px;
+}
+ 
+.footer-info {
+    background-color: #5e2613;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;  
+    padding: 20px 60px;    
+}
+ 
+.redessociais,
+.contato {
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+}
+ 
+.redessociais {
+    margin-left:300px;
+}
+ 
+.contato {
+    margin-right:400px;
+}
+ 
+.footer-info p {
+    color: #ffffff;
+    font-size: 20px;
+}
+ 
+.footer-info h2 {
+    color: #ff7a00;
+    font-size: 23px;
+}
+ 
+.item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+ 
+.social {
+    display: flex;
+    gap: 50px;
+}
+ 
+.line {
+    width: 2px;
+    height: 80px;
+    background-color: #d0633e;
+}
+ 
+.contato a {
+    color: white;
+    text-decoration: none;
+}
+ 
+.item img {
+    width: 50px;
+}
+ 
+@media screen and (max-width:768px){
+ 
+*{
+ 
+    box-sizing:border-box;
+ 
+}
+ 
+html,
+ 
+body{
+ 
+    width:100%;
+ 
+    overflow-x:hidden;
+ 
+}
+ 
+img{
+ 
+    max-width:100%;
+ 
+    height:auto;
+ 
+}
+ 
+nav{
+ 
+    padding:15px 20px;
+ 
+    display:flex;
+ 
+    justify-content:space-between;
+ 
+    align-items:center;
+    height: 70px;
+ 
+}
+ 
+nav img{
+ 
+    width:65px;
+ 
+    position:static;
+ 
+}
+ 
+.botão-hamburger{
+ 
+    display:block;
+ 
+    width:40px;
+ 
+    cursor:pointer;
+ 
+    position:static;
+ 
+}
+ 
+.navegação{
+ 
+    position:absolute;
+ 
+    top:80px;
+ 
+    right:20px;
+ 
+    width:220px;
+ 
+    background:#c83f28;
+ 
+    border-radius:15px;
+ 
+    padding:20px;
+ 
+    opacity:0;
+ 
+    visibility:hidden;
+ 
+    transition:.3s;
+ 
+}
+ 
+.navegação.active{
+    opacity:1;
+    visibility:visible;
+    width: 100%;
+    left: 0%;
+ 
+}
+ 
+.navegação ul{
+ 
+    display:flex;
+ 
+    flex-direction:column;
+ 
+    gap:20px;
+ 
+    margin:0;
+ 
+}
+ 
+.alt{
+ 
+    left:0;
+ 
+    color:white;
+ 
+}
+ 
+.cadastro{
+ 
+    display:none;
+ 
+}
+ 
+ 
+.hero{
+ 
+    flex-direction: column-reverse;
+    display: flex;
+    text-align:center;
+ 
+    padding:50px 20px;
+ 
+    gap:35px;
+ 
+}
+ 
+.textos-hero h1{
+ 
+    position:static;
+ 
+    font-size:52px;
+ 
+}
+ 
+.textos-hero p{
+ 
+    position:static;
+    font-size:24px;
+ 
+}
+ 
+.hero img{
+    position:static;
+    width:100%;
+    max-width:380px;
+    order:1;
+}
+ 
+.textos-hero {
+    position: static;
+    order: 2;
+}
+
+.hero a{
+    display:inline-block;
+    width:auto;
+    position: static;
+    order:3;
+}
+ 
+.quem-somos{
+    display:flex;
+    flex-direction:column;
+    padding:50px 20px;
+    height:auto;
+}
+ 
+.sobre{
+ 
+    position:static;
+ 
+    width:100%;
+ 
+    text-align:center;
+ 
+}
+ 
+.sobre h2{
+ 
+    margin:0;
+ 
+    font-size:42px;
+ 
+}
+ 
+.sobre p{
+    position:static;
+    margin:20px 0;
+    font-size:18px;
+}
+ 
+.sobre p br {
+    display: none;
+}
+ 
+.quem-somos-img{
+ 
+    position:static;
+ 
+    width:100%;
+ 
+    max-width:420px;
+ 
+    margin:30px auto;
+ 
+}
+ 
+.cards{
+ 
+    position:static;
+ 
+    display:flex;
+ 
+    flex-direction:column;
+ 
+    align-items:center;
+ 
+    gap:25px;
+ 
+}
+ 
+.card{
+ 
+    width:100%;
+ 
+    max-width:340px;
+ 
+}
+ 
+.sec-cardapio{
+ 
+    padding:50px 20px;
+ 
+}
+ 
+.sec-cardapio h2{
+ 
+    font-size:48px;
+ 
+    position:static;
+ 
+}
+ 
+.cardapio-produtos{
+ 
+    grid-template-columns:1fr;
+ 
+    gap:40px;
+ 
+}
+ 
+.bloco-esquerda,
+.bloco-direita{
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+    gap:25px;
+}
+ 
+.bloco-direita {
+    flex-direction: column-reverse;
+}
+ 
+.imagens img{
+ 
+    left:0;
+ 
+    width:220px;
+ 
+    height:auto;
+ 
+}
+ 
+.texto h3{
+ 
+    flex-direction:column;
+ 
+    gap:10px;
+ 
+    font-size:24px;
+ 
+}
+ 
+.texto p{
+ 
+    font-size:18px;
+ 
+}
+ 
+.linha-destaque,
+ 
+.linha-destaque p{
+ 
+    width:100%;
+ 
+}
+ 
+.valor-pastel{
+ 
+    margin-left:0;
+ 
+}
+.cta {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 30px;
+}
+ 
+.texto-cta {
+    margin-left: 0;
+}
+ 
+.texto-cta h2 {
+    font-size: 55px;
+}
+ 
+.texto-cta p {
+    font-size:30px;
+}
+.texto-cta p span {
+    font-size:30px;
+}
+.texto-cta hr {
+    width:300px;
+    margin: 20px auto;
+}
+.btn-cta {
+    padding:10px;
+    width: 320px;
+}
+.btn-cta img {
+    margin-left:8px;
+}
+.img-cta img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+ 
+.footer-info {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    padding: 40px 25px;
+    text-align: center;
+}
+ .redessociais,
+.contato {
+    margin: 0;
+    align-items: center;
+}
+  .social {
+        display: flex;
+        flex-direction: column;
+}
+.line {
+    display: none;
+}
+ 
+}
